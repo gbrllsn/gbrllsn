@@ -1,54 +1,23 @@
-# Sean Gabrielle Torres
-
-**Software Developer · Data & Systems**
-
-Information Technology student building toward data engineering and cybersecurity — moving comfortably between frontend interfaces, backend logic, and the databases underneath them.
-
----
-
-## Currently
-
-- Studying **BS Information Technology** at the University of Science and Technology of Southern Philippines
-- Focusing on **JavaScript, TypeScript,** and **Python**
-- Reading into **cybersecurity fundamentals** and network protection
-- Thinking in terms of **data engineering** — pipelines, schemas, and the systems that move information reliably
-
----
-
-## Stack
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,php,c,cpp,html,css,mysql,postgres,figma,vscode,git,github&theme=dark" />
-
----
-
-## Elsewhere
-
-<div align="center">
-  <table style="background-color: #2b2926; border: 1px solid #4a4743; border-radius: 6px; width: 70%; border-collapse: collapse;">
-    <!-- Email -->
-    <tr>
-      <td align="center" style="padding: 12px; color: #e3e3e3; border-bottom: 1px solid #4a4743;">
-        Email: <a href="mailto:seangabrielletorres@gmail.com" style="color: #baca44; text-decoration: none;">seangabrielletorres@gmail.com</a>
-      </td>
-    </tr>
-    <!-- Chess -->
-    <tr>
-      <td align="center" style="padding: 12px; color: #e3e3e3; border-bottom: 1px solid #4a4743;">
-        Chess: 
-        <a href="https://www.chess.com/member/0s9e2n" style="color: #baca44; text-decoration: none;">Chess.com</a>
-      </td>
-    </tr>
-    <!-- Film / Music -->
-    <tr>
-      <td align="center" style="padding: 12px; color: #e3e3e3;">
-        Film / Music: 
-        <a href="https://letterboxd.com/gbrllsn/" style="color: #baca44; text-decoration: none;">Letterboxd</a> · 
-        <a href="https://open.spotify.com/user/82ecm6r9f2caipck08oafkiva?si=18332cbe664f4fae" style="color: #baca44; text-decoration: none;">Spotify</a>
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-<sub>Thanks for stopping by.</sub>
+⢕⢕⢕⠁⠀⠀⠅⠕⡝⡿⡇⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⢁⠃⠅⠁⠀⠀⠀⠁⠐⠈⠀⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀
+⡖⣕⢇⠡⢐⠈⡀⠁⠒⠂⠑⠐⠀⠀⠀⠀⠂⠀⠀⠀⠀⠀⠂⠀⠂⠂⠂⠈⠀⠁⠀⠀⠀⢀⠀⡀⠈⠀⠁⠁⢁⢁⢀⢁
+⢧⢳⡹⡍⡇⡇⡕⢕⢱⢨⠢⡢⢣⢑⠕⡌⡢⠪⡐⡅⡪⢰⢐⠢⡪⢰⠡⡣⡑⢥⠱⡑⡍⡆⡕⡌⢎⢪⠪⡪⡒⡔⡅⡇   sean@gbrllsn
+⡳⡳⣕⢯⡺⣿⣿⣽⣿⣿⣿⣾⢵⡳⣹⡪⡮⣫⡺⡜⠎⠧⠳⡙⠜⣎⢧⡳⣹⡪⣳⢽⣜⣮⢾⢼⣕⣗⡽⣪⣞⢾⣾⣿   ------------------------------
+⡝⡮⡳⣝⢞⢿⢯⢿⣿⣿⣿⣟⢗⡽⣺⢪⠏⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠪⢺⣳⣻⢾⣽⣻⣟⢾⣺⣽⣽⢾⣿⣿⣿   Role ....... 3rd-Year BSIT Student
+⣝⢮⡫⡮⡳⣝⢮⣫⢟⡿⣽⡺⣵⡫⡮⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠳⣽⣻⣞⣷⢽⣯⣟⡷⣟⣿⣿⣿⣿   Location ... Cagayan de Oro, PH
+⢮⡳⣝⢮⡫⡞⡮⡮⡯⣞⣵⣻⣺⡪⠃⠀⠀⠀⠀⠀⠀⠀⡀⠔⡈⠀⡀⠀⠀⠀⠀⣳⣿⣳⡿⣯⡷⣿⢽⣯⢿⣺⢷⣿   Code ....... Python, Java, JS, TS, PHP
+⣗⣝⢮⡳⣝⣕⢯⡺⣝⡮⣞⣞⡼⣎⠀⠀⢀⢀⢀⢀⢈⢰⢡⠣⠈⡈⠐⡀⠀⠀⠀⣺⣯⣿⣿⡯⣿⣽⡿⡾⣟⣿⣻⣯   Data ....... MySQL, PostgreSQL, MongoDB
+⡮⣞⣗⡽⣪⢮⢗⡯⣗⣟⢾⢵⣻⢮⠄⢀⢎⠂⠃⠡⢑⢜⢜⢜⠑⠘⠕⢕⢆⠀⢠⣿⣿⣿⣷⣿⣿⣷⣿⣟⣿⣳⣟⣾   Tools ...... Git, Excel, Google Sheets
+⣿⣿⣮⡻⡮⡯⣯⢯⣗⡯⣟⣿⣽⣯⠣⡐⡅⣇⢇⢇⢕⢜⢎⢎⢎⢆⢇⡇⡗⡀⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢷⣻⣺   Speaks ..... English, Filipino, Bisaya
+⣿⣿⣷⣫⢯⡻⡾⣽⣺⡽⣿⣿⣿⣿⡘⡌⡎⡎⡎⡎⡎⡊⢇⢓⢝⢜⡕⣕⢇⢇⢾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣯
+⣿⣟⡧⡷⡽⡾⣽⣳⣟⣿⣻⣿⣿⣿⣗⠜⡌⡎⡎⢎⠆⡕⢕⢕⢕⢇⢧⢳⢱⢱⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⣿⣾   Building ... Lendly (item rental app)
+⣿⢾⡽⡽⣽⣻⣽⢷⣿⣿⣿⣿⣿⣿⣿⣿⢸⢨⢢⠡⢢⢨⢰⢠⢡⢱⢱⢣⣳⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣯⣿⣿⣷   Open to .... Part-time & freelance work
+⣟⡿⣽⢽⣞⣿⣻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡡⡣⡹⡰⡱⡨⡪⣪⢪⢪⢪⣿⡿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣻
+⣿⣿⣯⢟⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⡖⠨⠊⠎⢎⠇⢏⠎⡪⢸⡘⢷⣻⢿⣻⢿⣿⣿⣿⣿⣿⣿⣿⣿⣯⣿⣻   Contact
+⣿⡿⣞⣿⢿⣾⣿⣿⣿⣿⣿⡿⣿⣟⡿⣽⡋⠨⡨⠂⢌⠠⡐⡐⢌⢢⢣⡃⠨⢺⢽⡹⡽⣺⢞⣟⣿⢿⢿⣟⣷⣻⣞⣿   ------------------------------
+⣿⣿⣿⣻⣿⣿⣺⣵⢿⡽⣾⠟⠟⠎⠋⢐⠀⠀⡪⠨⡂⠌⢌⠪⡊⡎⡆⡃⢈⠂⠅⠈⢉⠚⠝⠺⡝⣯⢟⣞⡵⣻⣺⢽   Email ...... seangabrielletorres@gmail.com
+⣿⣿⢷⣿⡟⡙⠓⠍⠂⠠⠀⠂⠀⠀⠀⠂⡈⠀⢐⠑⠌⢜⠨⡊⢜⠌⡂⢀⢂⠡⠁⠀⠄⠀⢂⠡⠐⢈⢑⢑⠩⡓⡽⣝   LinkedIn ... in/seangabt
+⣯⣿⡻⢁⠢⢐⠠⠁⠐⡀⠐⠀⠀⠈⠀⠀⠄⠂⠠⠡⡑⢅⠪⡨⢂⠊⢀⠐⢀⠐⠀⠐⠀⢈⠠⠐⠈⠄⢂⠂⠕⡐⢌⠪   Portfolio .. sgtorres.vercel.app
+⣿⠣⠨⠐⡐⡀⡂⢁⠂⠀⠄⠂⠀⠀⠈⠀⠂⡈⡀⡣⢪⢊⢎⠆⠕⠈⢀⠐⡀⠄⠁⠀⠂⠠⠐⠀⠌⠨⠐⡨⠨⠠⠡⢊
+⠡⢈⠂⢅⠐⡀⡂⠄⠀⡁⠀⠀⠀⢀⠀⠁⡐⢐⠠⡈⠪⡊⠀⠀⠀⠁⠄⠄⠠⠀⠀⡈⠀⠐⢈⠀⠡⠈⡐⢐⠨⠨⠨⢂
+```
