@@ -16,9 +16,12 @@
 ⣟⡿⣽⢽⣞⣿⣻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡡⡣⡹⡰⡱⡨⡪⣪⢪⢪⢪⣿⡿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣻
 ⣿⣿⣯⢟⣷⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⡖⠨⠊⠎⢎⠇⢏⠎⡪⢸⡘⢷⣻⢿⣻⢿⣿⣿⣿⣿⣿⣿⣿⣿⣯⣿⣻   Contact
 ⣿⡿⣞⣿⢿⣾⣿⣿⣿⣿⣿⡿⣿⣟⡿⣽⡋⠨⡨⠂⢌⠠⡐⡐⢌⢢⢣⡃⠨⢺⢽⡹⡽⣺⢞⣟⣿⢿⢿⣟⣷⣻⣞⣿   ------------------------------
-⣿⣿⣿⣻⣿⣿⣺⣵⢿⡽⣾⠟⠟⠎⠋⢐⠀⠀⡪⠨⡂⠌⢌⠪⡊⡎⡆⡃⢈⠂⠅⠈⢉⠚⠝⠺⡝⣯⢟⣞⡵⣻⣺⢽   Email ...... <ahref="mailto:seangabrielletorres@gmail.com">seangabrielletorres@gmail.com</a>
-⣿⣿⢷⣿⡟⡙⠓⠍⠂⠠⠀⠂⠀⠀⠀⠂⡈⠀⢐⠑⠌⢜⠨⡊⢜⠌⡂⢀⢂⠡⠁⠀⠄⠀⢂⠡⠐⢈⢑⢑⠩⡓⡽⣝   LinkedIn ... <a href="https://www.linkedin.com/in/seangabt/">in/seangabt</a>
-⣯⣿⡻⢁⠢⢐⠠⠁⠐⡀⠐⠀⠀⠈⠀⠀⠄⠂⠠⠡⡑⢅⠪⡨⢂⠊⢀⠐⢀⠐⠀⠐⠀⢈⠠⠐⠈⠄⢂⠂⠕⡐⢌⠪   Portfolio .. <a href="https://sgtorres.vercel.app">sgtorres.vercel.app</a>
+⣿⣿⣿⣻⣿⣿⣺⣵⢿⡽⣾⠟⠟⠎⠋⢐⠀⠀⡪⠨⡂⠌⢌⠪⡊⡎⡆⡃⢈⠂⠅⠈⢉⠚⠝⠺⡝⣯⢟⣞⡵⣻⣺⢽   Email ...... <a href="mailto:seangabrielletorres@gmail.com">seangabrielletorres@gmail.com
+</a>
+⣿⣿⢷⣿⡟⡙⠓⠍⠂⠠⠀⠂⠀⠀⠀⠂⡈⠀⢐⠑⠌⢜⠨⡊⢜⠌⡂⢀⢂⠡⠁⠀⠄⠀⢂⠡⠐⢈⢑⢑⠩⡓⡽⣝   LinkedIn ... <a href="https://www.linkedin.com/in/seangabt/">in/seangabt
+</a>
+⣯⣿⡻⢁⠢⢐⠠⠁⠐⡀⠐⠀⠀⠈⠀⠀⠄⠂⠠⠡⡑⢅⠪⡨⢂⠊⢀⠐⢀⠐⠀⠐⠀⢈⠠⠐⠈⠄⢂⠂⠕⡐⢌⠪   Portfolio .. <a href="https://sgtorres.vercel.app">sgtorres.vercel.app
+</a>
 ⣿⠣⠨⠐⡐⡀⡂⢁⠂⠀⠄⠂⠀⠀⠈⠀⠂⡈⡀⡣⢪⢊⢎⠆⠕⠈⢀⠐⡀⠄⠁⠀⠂⠠⠐⠀⠌⠨⠐⡨⠨⠠⠡⢊
 ⠡⢈⠂⢅⠐⡀⡂⠄⠀⡁⠀⠀⠀⢀⠀⠁⡐⢐⠠⡈⠪⡊⠀⠀⠀⠁⠄⠄⠠⠀⠀⡈⠀⠐⢈⠀⠡⠈⡐⢐⠨⠨⠨⢂
 ```
